@@ -1,0 +1,26 @@
+{
+  "id": "grafana-pyroscope",
+  "recipe": "grafana-pyroscope-v1",
+  "version": "2.4.4.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-grafana-pyroscope#readme",
+  "official": "https://grafana.com/docs/pyroscope/latest/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Grafana Pyroscope",
+      "auth": "Grafana Labs and Pyroscope contributors",
+      "descript": "Ingest, store and query continuous application profiles.",
+      "important": "The profile API uses NAS loopback port 19523. Profile data remains in local Docker volumes.",
+      "release_note": "Initial TOS release with standalone filesystem storage."
+    },
+    "zh-cn": {
+      "name": "Grafana Pyroscope",
+      "auth": "Grafana Labs 与 Pyroscope 贡献者",
+      "descript": "接收、存储和查询应用的持续性能剖析数据。",
+      "important": "剖析接口使用 NAS 本机回环端口 19523，数据保存在本机 Docker 卷。",
+      "release_note": "首次发布 TOS 版本，使用独立文件系统存储。"
+    }
+  }
+}
